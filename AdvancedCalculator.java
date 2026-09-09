@@ -8,7 +8,7 @@ public class AdvancedCalculator extends JFrame implements ActionListener {
     double num1, num2, result;
     char operator;
     String history = "";
-
+// #mahektheme used
     AdvancedCalculator() {
         setTitle("Advanced Calculator");
         setSize(320, 480);
